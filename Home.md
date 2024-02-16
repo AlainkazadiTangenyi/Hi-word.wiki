@@ -20,8 +20,9 @@ Pour la réalisation et le  développement de ce projet, il sera question d’un
 Dans ce contexte, la société d’établissement d’accueil nous a confié le développement d'un site Web,  qui consiste en un système centralisé d’une réservation en ligne, Le contexte général par lequel se déroulé le projet, il présente d'abord l'organisme d'accueil et décrit ensuite le contexte général ainsi que le principaux objectifs de l'application. 
 Prototype Low-fidelity, technique de jeu de rôle, sketching, méthode storyboarding, fonctionnel numérique.
 
+https://drive.google.com/file/d/1T2t7R7EhDzeA61SFk5rJcdWz8Liswhdr/view?usp=drivesdk
 
 Licence 
-Propriétaire.
+Propriétaire CC BY-NC-ND
 
 
